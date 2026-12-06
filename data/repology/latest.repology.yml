@@ -94,6 +94,18 @@
     - me@ezrizhu.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: try
+  visiblename: try
+  version: 0.2.1
+  origversion: null
+  status: outdated
+  summary: Lets you run a command and inspect its effects before changing your live system
+  maintainers:
+    - p3dimaria@hotmail.it
+    - me@ezrizhu.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: try
   visiblename: try
