@@ -118,3 +118,28 @@
     - me@ezrizhu.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: try
+  binname: try
+  visiblename: try
+  version: 0.2.0
+  origversion: 0.2.0-3
+  status: outdated
+  summary: Try lets you run a command and inspect its effects before changing your live system
+  maintainers:
+    - brokenpip3@aur
+    - brokenpip3-bot@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: try-git
+  binname: try-git
+  visiblename: try-git
+  version: r258.833624c
+  origversion: r258.833624c-1
+  status: rolling
+  summary: Run a command and inspect its effects before changing your live system.
+  maintainers:
+    - hv15@aur
+  licenses:
+    - MIT
